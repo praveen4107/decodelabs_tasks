@@ -1,0 +1,11 @@
+track,skills
+Backend Engineering,"python fastapi sql docker api postgresql"
+Machine Learning,"python pandas numpy sklearn tensorflow statistics"
+Data Engineering,"python spark sql airflow kafka cloud"
+Cloud Computing,"aws docker kubernetes terraform linux"
+DevOps,"docker kubernetes linux ci_cd aws"
+Frontend Development,"html css javascript react typescript"
+Full Stack,"react nodejs express mongodb sql docker"
+Cybersecurity,"linux networking security cryptography"
+Mobile Development,"flutter kotlin android java"
+AI Research,"python pytorch transformers deep_learning"
