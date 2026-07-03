@@ -44,6 +44,20 @@ Visualization
 
 ---
 
+## Project Structure
+
+```text
+Task-2-Data-Classification/
+
+├── iris_classifier.py
+├── requirements.txt
+├── README.md
+├── dashboard.png
+└── screenshots/
+```
+
+---
+
 ## Dataset Information
 
 | Property    | Value     |
