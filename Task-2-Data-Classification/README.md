@@ -191,17 +191,3 @@ virginica
 * Confusion Matrix
 * F1 Score
 * Model Validation
-
----
-
-## Project Structure
-
-```text
-Task-2-Data-Classification/
-
-├── iris_classifier.py
-├── requirements.txt
-├── README.md
-├── dashboard.png
-└── screenshots/
-```
